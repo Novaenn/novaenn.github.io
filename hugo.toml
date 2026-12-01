@@ -13,17 +13,18 @@ style = "gruvbox"
 
 [params]
     author = "Samuele Bella"
-    info = "Cybersecurity Student"
+    info = "Cybersecurity Engineer at Leonardo"
     description = "Samuele Bella's personal website"
     keywords = "blog,developer,personal"
     #avatarurl = "images/avatar.jpg"
     #gravatar = "john.doe@example.com"
 
-    faviconSVG = "/img/favicon.svg"
-    favicon_32 = "/img/favicon-32x32.png"
-    favicon_16 = "/img/favicon-16x16.png"
+    faviconSVG = "/images/favicon.svg"
+    favicon_32 = "/images/favicon-32x32.png"
+    favicon_16 = "/images/favicon-16x16.png"
+    mask_icon_color = "#555555"
 
-    since = 2025
+    since = 2022
 
     enableTwemoji = true
 
@@ -73,7 +74,7 @@ url = "about/"
 
 [[menu.main]]
 name = "Blog"
-weight = 1
+weight = 2
 url = "posts/"
 
 [[menu.main]]

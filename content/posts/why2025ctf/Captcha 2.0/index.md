@@ -76,13 +76,13 @@ This is a clear attempt at a **Blind SQLi Injection**, where the attacker is try
 Every subsequent POST Request tries to infer the name of the first table of the database, which is **userTable**.
 Then, from packet 66738, the attacker tries to perform a Blind SQL Injection on the password column of userTable.
 
-An interesting packet is 66910, the attacker tries `user = test' AND (SELECT SUBSTR(password,1,1)  FROM userTable LIMIT 0,1) = 'f` and the server responds with an HTTP 302 Found, before giving the HTTP 200 OK which shows a succesful login:
+An interesting packet is 66910, the attacker tries `user = test' AND (SELECT SUBSTR(password,1,1)  FROM userTable LIMIT 0,1) = 'f` and the server responds with an HTTP 302 Found, before giving the HTTP 200 OK which shows a successful login:
 {{< figure src="images/Blind SQLI-2.png" alt="Blind SQLi 2" >}}
 
 If we filter by `http.response == 302` we can see every HTTP 302 Found response, which helps us find the correct characters for every password position.
-The flag might be the password itself, we just need to get all the succesful login attempts and concatenate the characters.
+The flag might be the password itself, we just need to get all the successful login attempts and concatenate the characters.
 
-To extract these login attempts, we must first extract every packet with an HTTP 200 response that contains the succesful "Welcome user" message. 
+To extract these login attempts, we must first extract every packet with an HTTP 200 response that contains the successful "Welcome user" message.
 This script leverages the scapy library to help us do exactly this:
 ```python
 #!/usr/bin/env python3
@@ -223,11 +223,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()```
+    main()
+```
 
-This script reads every packet, decompresses with GZIP the HTTP traffic, and checks if it contains the succesful login string. If it does, the packet is saved inside `captured_packets.txt`.
+This script reads every packet, decompresses with GZIP the HTTP traffic, and checks if it contains the successful login string. If it does, the packet is saved inside `captured_packets.txt`.
 
-By analizing the .txt file, we can see that the first 5 characters of the password are indeed **flag{** so our initial intuition was correct.
+By analyzing the .txt file, we can see that the first 5 characters of the password are indeed **flag{** so our initial intuition was correct.
 
 Now, we could extract the flag manually, or, we could spend the next 20 minutes of our lives to build a regex that extracts each flag character from the packets:
 ```python

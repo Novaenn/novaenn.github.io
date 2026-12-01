@@ -2,35 +2,34 @@
 title: "Skills 👨‍💻"
 ---
 
-
 ## Tools 🔧
 
-I use on a daily basis: \
-    • I use ***GNU/Linux*** as my main OS \
-    • I use ***bash*** or ***zsh*** as my shells \
-    • ***vim*** for text editing \
-    • ***git*** for version control \
-    • Various front-end frameworks such as ***Hugo*** (The framework that I used to build this website)     
-    • LaTeX / Markdown / toml / JSON 
+Daily tools:
+
+- **OS:** GNU/Linux
+- **Shells:** bash and zsh
+- **Editor:** vim
+- **Version control:** git
+- **Static site generation:** Hugo (this site is built with it)
+- **Formats:** LaTeX, Markdown, TOML, and JSON
 
 ## Technologies 💻
 
-I mainly choose between ***Python***, ***C*** or ***Java*** as my main programming languages, even though I dabbled in ***MIPS assembly*** and ***C++***.
+I mainly work in **Python**, **C**, and **Java**, and I have also worked with **MIPS assembly** and **C++**.
 
 ## Studying 🧠
 
-I'm currently learning about: \
-    • ***Vue.js*** \
-    • ***Go*** \
-    • ***Docker*** \
-    • ***Kubernetes***
+I'm currently learning:
 
-I also started reading some research papers regarding the field of system vulnerabilities. I recently finished [Meltdown and Spectre](https://meltdownattack.com/) and am currently reading about other security vulnerabilities that exploit speculative execution such as [PACMAN](https://pacmanattack.com/). 
-    
+- **Vue.js**
+- **Go**
+- **Docker**
+- **Kubernetes**
+
+I'm also reading research on system vulnerabilities. I recently finished [Meltdown and Spectre](https://meltdownattack.com/) and am now reading about speculative-execution attacks such as [PACMAN](https://pacmanattack.com/).
+
 ## Hobbies 📖
 
-• [I am obsessed by books](https://www.goodreads.com/user/show/84456037-samuele) \
-• [I enjoy playing videogames](https://steamcommunity.com/id/Novaenn)
-• [I listen 24/7 to music](https://open.spotify.com/user/iaxhm19qj0sjg1wovxl3q0mia)
-
-
+- [I am obsessed with books](https://www.goodreads.com/user/show/84456037-samuele)
+- [I enjoy playing video games](https://steamcommunity.com/id/Novaenn)
+- [I listen to music 24/7](https://open.spotify.com/user/iaxhm19qj0sjg1wovxl3q0mia)

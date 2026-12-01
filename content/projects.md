@@ -1,12 +1,12 @@
 ---
 title: "Projects 👷🏻"
 ---
-**[AgenticHackRomeProject](https://github.com/Novaenn/AgenticHackRomeProject)** · [Live site](https://samuelebella.com/AgenticHackRomeProject)
+**[AgenticHackRomeProject](https://github.com/Novaenn/AgenticHackRomeProject)** · [Live site](https://www.samuelebella.com/AgenticHackRomeProject)
 
 - Built Insieme, a Telegram assistant for organizing group outings in Rome, during the AgenticHackRome hackathon.
 - Uses an AI agent to extract destinations, dates and times from conversations and create polls.
 
-**[Orbit](https://github.com/Novaenn/Orbit)** · [Live site](https://samuelebella.com/Orbit)
+**[Orbit](https://github.com/Novaenn/Orbit)** · [Live site](https://www.samuelebella.com/Orbit)
 
 - Built a running dashboard that analyzes activity CSV exports from Intervals.icu.
 - Visualizes training volume, fitness, race predictions and personal bests, keeping imported data in the browser.

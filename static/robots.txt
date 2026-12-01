@@ -1,4 +1,4 @@
-Sitemap: https://samuelebella.com/sitemap.xml
+Sitemap: https://www.samuelebella.com/sitemap.xml
 
 User-agent: *
 Disallow:

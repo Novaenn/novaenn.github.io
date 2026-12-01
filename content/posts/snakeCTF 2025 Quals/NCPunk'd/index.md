@@ -23,7 +23,7 @@ NCPunk'd is a Network challenge from the SnakeCTF Quals.
 The .pcap file we are given seems to be a capture of a legacy Novell NetWare network. The packets show a client performing DNS queries, communicating with a router via RIP, and then establishing a connection and interacting with a NetWare server using the IPX, SAP, and NCP protocols.
 {{< figure src="images/NCPunkd_Capture.png" alt="NCPunk'd Capture" >}}
 
-The **Internetwork Packet Exchange** (IPX) is a network-layer protocol used during the 1980s while the **Network Control Protocol** (NCP) is a communication protocol which provided the transport layer of the protocol stack running on host computers of the ARPANET.
+The **Internetwork Packet Exchange** (IPX) is a network-layer protocol used during the 1980s, while the **NetWare Core Protocol** (NCP) is Novell NetWare's request/response protocol for file, print, and directory services, typically carried over IPX/SPX.
 
 From frame 180 onwards, we have a huge number of client requests "C Get Volume and Purge Information for Volume" which means that the client is making a request to the server to get information about a specific volume.
 
@@ -48,7 +48,7 @@ But good luck reversing **that**.
 ```
 Thank god Mr. sys_admin told us that the encryption tool is inside this packet capture otherwise I would have probably bashed my head figuring out how to decrypt that string.
 
-On Wireshark, we can CTRL-F and search for all occurences of the string "Encrypt" in the packets and guess what? We find an *encrypt.pyc* file which is read, great!
+On Wireshark, we can CTRL-F and search for all occurrences of the string "Encrypt" in the packets and guess what? We find an *encrypt.pyc* file which is read, great!
 The content read is not humanly-readable since a .pyc file is a Python compiled file that contains bytecode. 
 
 Luckily for us, python decompilers such as [Uncompyle6](https://github.com/rocky/python-uncompyle6) exist. They essentially translate Python bytecode back into equivalent Python source code.
